@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b6a">
+  <meta name="description" content="Controle de absenteísmo da enfermagem. Um lançamento para a relação nominal, a FORM institucional e os gráficos em Excel.">
+  <title>Absenteísmo · Enfermagem</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./vendor/jszip.min.js" defer></script>
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Pular para o conteúdo</a>
+  <aside class="sidebar">
+    <a class="brand institution-brand" href="#overview" aria-label="Instituto Dante Pazzanese de Cardiologia, Absenteísmo, início"><img src="./logo-dante.svg" width="190" height="70" alt="Instituto Dante Pazzanese de Cardiologia"><span class="brand-app">Absenteísmo<small>GESTÃO DE ENFERMAGEM</small></span></a>
+    <div class="unit-label">ÁREA DE TRABALHO</div>
+    <nav aria-label="Navegação principal" id="navigation"></nav>
+    <div class="sidebar-bottom"><div class="local-icon" id="storage-icon"></div><strong>Seus dados, neste navegador</strong><p>Faça um backup para continuar em outro aparelho.</p><button class="side-link" data-action="backup">Baixar backup</button><button class="side-link" data-action="restore">Restaurar backup</button><span class="sidebar-version">UCG · Controle assistencial</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="topbar-context"><span class="mini-square">U</span><span id="unit-name">Unidade Cardiológica Geral</span></div><div class="saved-state" id="save-status" role="status">Pronto para preencher</div></header>
+    <div class="page-toolbar"><div><div class="eyebrow">INDICADORES DA EQUIPE</div><h1 id="page-title">Visão geral</h1><p id="page-description">Acompanhe as ausências e prepare os relatórios do mês.</p></div><div class="toolbar-actions"><div class="period-picker"><label class="sr-only" for="month">Mês</label><select id="month"></select><label class="sr-only" for="year">Ano</label><input id="year" type="number" min="2026" max="2100" value="2026" aria-label="Ano"></div><button class="button primary" data-action="export" id="export-button"></button></div></div>
+    <div id="demo-banner" class="demo-banner" hidden></div>
+    <main id="content" tabindex="-1"></main>
+    <footer class="page-footer"><span>Instituto Dante Pazzanese de Cardiologia · Enfermagem</span><button data-action="rules" class="text-button">Ver critérios de cálculo</button></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <input id="backup-file" type="file" accept="application/json,.json" hidden>
+  <noscript>Ative o JavaScript do navegador para usar o aplicativo.</noscript>
+</body>
+</html>
